@@ -350,4 +350,5 @@ For support, email support@phishing-detector.com or join our Discord community.
 
 ---
 
-**⚠️ Disclaimer**: This tool is for educational and protective purposes. Always verify suspicious URLs through multiple sources and maintain good cybersecurity practices.
+**⚠️ Disclaimer**: This tool is for educational and protective purposes. Always verify suspicious URLs through multiple sources and maintain good cybersecurity practices.#   n u t r i l e n s - w e b - s y s t e m - p r o j - p r o t o - s t y l e - n o t - f i n i s h  
+ 
